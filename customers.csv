@@ -1,0 +1,8 @@
+customer_id,name,email,company,plan,account_status,customer_since
+C001,Priya Shah,priya@harbourlaw.co.nz,Harbour Law,Professional,Active,2022-03-14
+C002,Tom Becker,tom@beckerarchitects.com.au,Becker Architects,Standard,Active,2023-07-01
+C003,Aroha Ngata,aroha@ngataaccounting.co.nz,Ngata Accounting,Enterprise,Active,2021-11-20
+C004,James Liu,james@liuengineering.com.au,Liu Engineering,Standard,Overdue,2024-02-09
+C005,Sophie Martin,sophie@martinmarketing.co.uk,Martin Marketing,Professional,Active,2023-04-18
+C006,Daniel Okafor,daniel@okaforsurveyors.com.au,Okafor Surveyors,Enterprise,Active,2020-09-05
+C007,Emma Wilson,emma@wilsondesign.co.nz,Wilson Design Studio,Standard,Trial,2026-12-01

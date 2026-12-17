@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "from": "priya@harbourlaw.co.nz",
+    "subject": "Charged twice this month",
+    "body": "Hi team, I've just checked our credit card statement and we've been charged twice for our December subscription. Can you please refund the duplicate payment? Thanks, Priya"
+  },
+  {
+    "ticket_id": "T-1002",
+    "from": "tom@beckerarchitects.com.au",
+    "subject": "Timesheet export keeps crashing",
+    "body": "When I try to export timesheets to CSV for last month, the page spins and then shows an error. I've tried Chrome and Edge. We need this for client billing. Tom"
+  },
+  {
+    "ticket_id": "T-1003",
+    "from": "sophie@martinmarketing.co.uk",
+    "subject": "How do I set up an invoice template?",
+    "body": "Hello, we'd like our invoices to show our new logo and bank details. Where do I change the invoice template? Cheers, Sophie"
+  },
+  {
+    "ticket_id": "T-1004",
+    "from": "james@liuengineering.com.au",
+    "subject": "Locked out of my account",
+    "body": "I can't log in. It says my account is locked after too many attempts and I haven't received the reset email. Please help, I have a client meeting this afternoon. James"
+  },
+  {
+    "ticket_id": "T-1005",
+    "from": "aroha@ngataaccounting.co.nz",
+    "subject": "URGENT - none of our staff can log in",
+    "body": "Since 8am today none of our 40 staff can access WorkflowMAX. We have payroll and client deadlines today. This is critical, please call me ASAP. Aroha"
+  },
+  {
+    "ticket_id": "T-1006",
+    "from": "daniel@okaforsurveyors.com.au",
+    "subject": "Adding a new staff member",
+    "body": "Hi, we've hired a new surveyor starting Monday. How do I add her as a user and give her access to timesheets only? Daniel"
+  },
+  {
+    "ticket_id": "T-1007",
+    "from": "unknown.person@gmail.com",
+    "subject": "Question",
+    "body": "hey is this thing working or not? nothing makes sense"
+  },
+  {
+    "ticket_id": "T-1008",
+    "from": "emma@wilsondesign.co.nz",
+    "subject": "Something looks wrong with our data",
+    "body": "I logged in this morning and I can see jobs and clients that don't belong to our company. Is someone else able to see our data too? Emma"
+  }
+]

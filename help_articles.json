@@ -1,0 +1,38 @@
+[
+  {
+    "article_id": "KB-01",
+    "title": "Duplicate or incorrect subscription charges",
+    "keywords": ["charged twice", "duplicate", "refund", "billing", "invoice", "payment"],
+    "content": "If you have been charged twice, the duplicate payment is refunded automatically within 5-7 business days once our billing team confirms it. Reply with the last 4 digits of the card and the charge dates so we can confirm faster."
+  },
+  {
+    "article_id": "KB-02",
+    "title": "Timesheet export errors",
+    "keywords": ["export", "timesheet", "csv", "crash", "error", "spinning"],
+    "content": "Large timesheet exports can time out. Workaround: export one week at a time, or use Reports > Timesheets > Schedule Export to receive the file by email. Our team is working on a permanent fix."
+  },
+  {
+    "article_id": "KB-03",
+    "title": "Customising your invoice template",
+    "keywords": ["invoice template", "logo", "bank details", "branding", "invoice"],
+    "content": "Go to Business > Settings > Templates > Invoice. Upload your logo under Branding and update bank details under Payment Information. Click Preview, then Save."
+  },
+  {
+    "article_id": "KB-04",
+    "title": "Locked account and password reset",
+    "keywords": ["locked", "login", "password", "reset", "can't log in", "access"],
+    "content": "Accounts lock for 30 minutes after 5 failed attempts. If the reset email does not arrive, check spam, then ask your account administrator to resend an invite from Business > Staff."
+  },
+  {
+    "article_id": "KB-05",
+    "title": "Adding staff and setting permissions",
+    "keywords": ["add user", "new staff", "permissions", "access", "staff member"],
+    "content": "Go to Business > Staff > Add Staff. Enter their name and email, then choose a privilege set. For timesheet-only access, select the 'Timesheet Only' privilege set."
+  },
+  {
+    "article_id": "KB-06",
+    "title": "Service status and outages",
+    "keywords": ["outage", "down", "nobody can log in", "not working", "status"],
+    "content": "Check status.workflowmax.example for live service status. Widespread login failures are treated as a priority incident and handled by the on-call engineering team."
+  }
+]
